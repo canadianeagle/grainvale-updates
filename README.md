@@ -2,7 +2,7 @@
 
 Hold a chord and move a lens across a collection of recordings. The key you play sets the pitch of each grain. The samples inside the lens supply its tone.
 
-[Explore Plugin Studio on Truevined](https://www.truevined.com/plugins)
+[Explore GRAINVALE and download the sound packs on Truevined](https://www.truevined.com/plugins/grainvale)
 
 ![GRAINVALE Lens view with sample map and performance keyboard.](https://pub-6083e6c138814c7ab54752ad53b632a6.r2.dev/grainvale/preview-b02e0885043de1da.png)
 
