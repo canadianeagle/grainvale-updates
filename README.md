@@ -6,6 +6,10 @@ Hold a chord and move a lens across a collection of recordings. The key you play
 
 ![GRAINVALE Lens view with sample map and performance keyboard.](https://pub-6083e6c138814c7ab54752ad53b632a6.r2.dev/grainvale/preview-b02e0885043de1da.png)
 
+## Listen and download
+
+[Listen to GRAINVALE on Truevined](https://www.truevined.com/plugins/grainvale#plugin-demos) · [Free WAV and SFZ packs](https://www.truevined.com/plugins/grainvale#plugin-packs)
+
 ## Explore a folder by ear
 
 1. Add short notes or isolated sounds in **Library**. Use **Locate** to center a lens on a recording.
