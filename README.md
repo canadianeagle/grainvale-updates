@@ -6,11 +6,27 @@ Hold a chord and move a lens across a collection of recordings. The key you play
 
 ![GRAINVALE Lens view with sample map and performance keyboard.](https://pub-6083e6c138814c7ab54752ad53b632a6.r2.dev/grainvale/preview-b02e0885043de1da.png)
 
+## Free Windows demo
+
+[Download GRAINVALE 1.1.0 for Windows x64](https://github.com/canadianeagle/grainvale-updates/releases/download/installer-v1.1.0/GRAINVALE-1.1.0-Windows-Setup.exe) · Standalone and VST3
+
+Play the free demo with the on-screen keyboard. Host MIDI, sound and chord presets, custom samples and project recall require activation. New licenses are currently unavailable. Install the x64 Visual C++ 2015–2022 Redistributable if needed. Windows may flag the unsigned installer.
+
+![GRAINVALE Windows demo with locked chord presets and playable keys](https://pub-6083e6c138814c7ab54752ad53b632a6.r2.dev/grainvale/demo-d711d919d960e128.png)
+
+SHA-256 for GRAINVALE-1.1.0-Windows-Setup.exe
+
+    aac036dbef3e0274c6f6afd67d51bcd7f0f611a880217cab4ca75a24aa777d9d
+
+### Try the built-in sounds
+
+Play a chord on the bottom keyboard. Hold it while dragging lens A over a new group of sounds. Reduce Size to hear individual grains, then raise Density to blend the tails together.
+
 ## Listen and download
 
 [Listen to GRAINVALE on Truevined](https://www.truevined.com/plugins/grainvale#plugin-demos) · [Free WAV and SFZ packs](https://www.truevined.com/plugins/grainvale#plugin-packs)
 
-## Explore a folder by ear
+## Explore a folder by ear after activation
 
 1. Add short notes or isolated sounds in **Library**. Use **Locate** to center a lens on a recording.
 2. Hold a note with **Follow** enabled. Drag the lens rim to expand the pool or add another lens to hear two parts of the collection together.
@@ -20,6 +36,6 @@ Hold a chord and move a lens across a collection of recordings. The key you play
 
 ## Release status
 
-GRAINVALE is in preview. There is no public installer or activation code for this build. Follow this repository for release announcements.
+The Latest release carries signed update metadata. Use the Windows demo link above to download the installer.
 
 Choose **Watch → Custom → Releases** on GitHub to follow new versions.
