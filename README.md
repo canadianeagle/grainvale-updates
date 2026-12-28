@@ -2,7 +2,7 @@
 
 Hold a chord and move a lens across a collection of recordings. The key you play sets the pitch of each grain. The samples inside the lens supply its tone.
 
-[Explore GRAINVALE and download the sound packs on Truevined](https://www.truevined.com/plugins/grainvale)
+[Explore GRAINVALE on Truevined](https://www.truevined.com/plugins/grainvale)
 
 ![GRAINVALE Lens view with sample map and performance keyboard.](https://pub-6083e6c138814c7ab54752ad53b632a6.r2.dev/grainvale/preview-b02e0885043de1da.png)
 
@@ -22,9 +22,11 @@ SHA-256 for GRAINVALE-1.1.0-Windows-Setup.exe
 
 Play a chord on the bottom keyboard. Hold it while dragging lens A over a new group of sounds. Reduce Size to hear individual grains, then raise Density to blend the tails together.
 
-## Listen and download
+## Listen and browse sound packs
 
-[Listen to GRAINVALE on Truevined](https://www.truevined.com/plugins/grainvale#plugin-demos) · [Free WAV and SFZ packs](https://www.truevined.com/plugins/grainvale#plugin-packs)
+[Listen to GRAINVALE on Truevined](https://www.truevined.com/plugins/grainvale#plugin-demos) · [Browse sound packs](https://www.truevined.com/plugins/grainvale#plugin-packs)
+
+Audio previews are public. Downloading full WAV and SFZ archives requires a qualifying plugin purchase.
 
 ## Explore a folder by ear after activation
 
