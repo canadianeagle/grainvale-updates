@@ -10,7 +10,7 @@ Hold a chord and move a lens across a collection of recordings. The key you play
 
 [Download GRAINVALE 1.1.0 for Windows x64](https://github.com/canadianeagle/grainvale-updates/releases/download/installer-v1.1.0/GRAINVALE-1.1.0-Windows-Setup.exe) · Standalone and VST3
 
-Play the free demo with the on-screen keyboard. Host MIDI, sound and chord presets, custom samples and project recall require activation. New licenses are currently unavailable. Install the x64 Visual C++ 2015–2022 Redistributable if needed. Windows may flag the unsigned installer.
+Play the free demo with the on-screen keyboard. Host MIDI, sound and chord presets, custom samples and project recall require activation. [Buy the full license for $19 USD](https://www.truevined.com/plugins/grainvale) with a one-time payment. Install the x64 Visual C++ 2015–2022 Redistributable if needed. Windows may flag the unsigned installer.
 
 ![GRAINVALE Windows demo with locked chord presets and playable keys](https://pub-6083e6c138814c7ab54752ad53b632a6.r2.dev/grainvale/demo-d711d919d960e128.png)
 
@@ -27,6 +27,10 @@ Play a chord on the bottom keyboard. Hold it while dragging lens A over a new gr
 [Listen to GRAINVALE on Truevined](https://www.truevined.com/plugins/grainvale#plugin-demos) · [Browse sound packs](https://www.truevined.com/plugins/grainvale#plugin-packs)
 
 Audio previews are public. Downloading full WAV and SFZ archives requires a qualifying plugin purchase.
+
+## Activate GRAINVALE
+
+Sign in to Truevined with the account you used at checkout. Open [Activation and download](https://www.truevined.com/plugins/grainvale#plugin-activation) and choose **Show activation code**. In the plugin or the standalone app, choose **Demo / Activate**, paste your code and press **Activate**.
 
 ## Explore a folder by ear after activation
 
